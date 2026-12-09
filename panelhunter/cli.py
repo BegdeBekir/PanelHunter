@@ -123,7 +123,7 @@ PANELS = [
     P("OPNsense", "firewall", {"t": r"OPNsense", "b": r"OPNsense"}, creds=True),
     P("Sophos Firewall", "firewall", {"t": r"Sophos", "b": r"Sophos (?:XG|UTM|Firewall)|webconsole/webpages"}),
     P("SonicWall", "firewall", {"t": r"SonicWall|SonicWALL", "b": r"SonicWall|SonicOS|sonicui"}, creds=True),
-    P("Check Point Gaia", "firewall", {"t": r"Gaia", "b": r"Check Point Gaia|cp_gaia"}),
+    P("Check Point Gaia", "firewall", {"t": r"\bGaia\b", "b": r"Check Point Gaia|cp_gaia"}),
     P("WatchGuard Firebox", "firewall", {"t": r"WatchGuard|Fireware", "b": r"WatchGuard|Fireware XTM"}, creds=True),
     P("Zyxel", "firewall", {"t": r"ZyXEL|Zyxel"}, creds=True),
     # --- storage / backup
