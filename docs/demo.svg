@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="956" height="492" viewBox="0 0 956 492" role="img" aria-label="panelhunter — network lab (Samba AD + services)">
+<rect width="956" height="492" rx="10" fill="#0d1117"/>
+<rect width="956" height="30" rx="10" fill="#161b22"/><rect y="20" width="956" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="478" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">panelhunter — network lab (Samba AD + services)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">panelhunter --from scan.json</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">URL                                  PANEL                            CATEGORY     VERSION  LOGIN</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">-----------------------------------  -------------------------------  -----------  -------  -----------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">https://10.77.0.21:443/              VMware vCenter                   hypervisor            ?</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">https://10.77.0.21:7443/ui/          VMware ESXi                      hypervisor            ?</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">http://10.77.0.21:9080/phpmyadmin/   phpMyAdmin                       db-admin     4.8.1    none (open)</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">http://10.77.0.42:8080/manager/html  Tomcat Manager                   app-manager           basic</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">https://10.77.0.50:9419/             Veeam Backup Enterprise Manager  backup                ?</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">https://10.77.0.100:443/             VMware ESXi                      hypervisor            ?</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">https://10.77.0.100:8006/            Proxmox VE                       hypervisor   7.4-3    ?</tspan></text>
+<text x="20" y="269"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET            FINDING</tspan></text>
+<text x="20" y="287"><tspan fill="#484f58">--------  ----------------  ----------------------------------------------------------------------------------------</tspan></text>
+<text x="20" y="305"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.21:9080   phpMyAdmin open without a login</tspan></text>
+<text x="20" y="323"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.100:443   Hypervisor / virtualisation manager reachable: VMware ESXi</tspan></text>
+<text x="20" y="341"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.100:8006  Hypervisor / virtualisation manager reachable: Proxmox VE</tspan></text>
+<text x="20" y="359"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.21:443    Hypervisor / virtualisation manager reachable: VMware vCenter</tspan></text>
+<text x="20" y="377"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.21:7443   Hypervisor / virtualisation manager reachable: VMware ESXi</tspan></text>
+<text x="20" y="395"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.21:9080   Database administration tool reachable: phpMyAdmin</tspan></text>
+<text x="20" y="413"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.21:9080   phpMyAdmin 4.8.1: index.php?target= local file inclusion (leads to RCE) (CVE-2018-12613)</tspan></text>
+<text x="20" y="431"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.42:8080   Application-server manager reachable: Tomcat Manager</tspan></text>
+<text x="20" y="449"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.42:8080   Tomcat Manager login over clear-text HTTP</tspan></text>
+<text x="20" y="467"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       10.77.0.50:9419   Backup console reachable: Veeam Backup Enterprise Manager</tspan></text>
+</g>
+</svg>

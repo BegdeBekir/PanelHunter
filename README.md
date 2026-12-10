@@ -4,6 +4,10 @@
 
 **Sweep every web port for the interfaces an attacker looks for first — iLO / iDRAC / IMM / CIMC, ESXi / vCenter / Proxmox, FortiGate / PAN-OS / NetScaler / BIG-IP, Synology / NetApp / Veeam, phpMyAdmin / Adminer / Mongo Express, Tomcat Manager, Zabbix / Cacti / PRTG, Webmin / ScreenConnect — and report each with its product, version, login type and whether the vendor ships default credentials, flagging panels that are open without a login, ask for passwords over clear-text HTTP, or run a version with a known critical flaw.**
 
+![PanelHunter — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Per web port:
 
 * **Identify** — 86 signatures in 14 categories (BMC, hypervisor, network device, firewall / VPN / ADC,
